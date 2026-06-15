@@ -3,6 +3,20 @@ __pycache__/
 *.py[codz]
 *$py.class
 
+# Binary files
+*.png
+*.pdf
+*.gif
+*.mp4
+*.webm
+*.jpg
+*.jpeg
+*.tiff
+*.tif
+*.ico
+*.bmp
+*.webp
+
 # C extensions
 *.so
 
