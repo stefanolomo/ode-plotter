@@ -69,4 +69,7 @@ ax2.grid(True)
 plt.tight_layout()
 plt.savefig('ode_plot.png', dpi=150)
 print("Gráfico guardado en ode_plot.png")
-plt.show()
+try:
+    plt.show()
+except KeyboardInterrupt:
+    pass
